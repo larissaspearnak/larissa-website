@@ -253,15 +253,11 @@ h3 {
 }
 
 .section-heading {
-  display: flex;
-  justify-content: space-between;
-  gap: 2rem;
-  align-items: end;
   margin-bottom: 1.4rem;
 }
 
 .section-heading h2 {
-  max-width: 12ch;
+  max-width: 100%;
 }
 
 .video-frame {
@@ -335,15 +331,26 @@ h3 {
 
 .contact {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.8fr);
-  gap: 2rem;
+  gap: 1.5rem;
   padding: clamp(1.25rem, 4vw, 2rem);
   margin-bottom: 3rem;
   box-shadow: var(--shadow);
 }
 
 .contact h2 {
-  max-width: 12ch;
+  max-width: 100%;
+}
+
+.contact-actions {
+  flex-wrap: nowrap;
+  margin-top: 0;
+}
+
+.contact .button {
+  min-height: 2.35rem;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.92rem;
+  white-space: nowrap;
 }
 
 .site-footer {
@@ -417,7 +424,7 @@ h3 {
     grid-template-columns: 1fr;
   }
 
-  .button {
+  .hero-actions .button {
     width: 100%;
   }
 }
